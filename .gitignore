@@ -1,0 +1,22 @@
+# Terraform state and plans are secret. Never commit them.
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+.terraform/
+
+# Variable files may hold your IP or secrets. Examples are allowed.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Local-only notes, screenshots, ledger
+private/
+
+# Keys and env files
+*.pem
+*.key
+.env
+.env.*
