@@ -20,3 +20,6 @@ private/
 *.key
 .env
 .env.*
+
+# Backend settings (bucket name) stay local
+backend.hcl
