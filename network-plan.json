@@ -1,0 +1,9 @@
+{
+  "vpc": "10.0.0.0/16",
+  "subnets": [
+    { "name": "public-a",  "cidr": "10.0.0.0/24",  "az": "ap-southeast-1a" },
+    { "name": "public-b",  "cidr": "10.0.1.0/24",  "az": "ap-southeast-1b" },
+    { "name": "private-a", "cidr": "10.0.10.0/24", "az": "ap-southeast-1a" },
+    { "name": "private-b", "cidr": "10.0.11.0/24", "az": "ap-southeast-1b" }
+  ]
+}
